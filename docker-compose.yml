@@ -8,6 +8,7 @@ services:
         - ./config.py:/home/tgproxy/config.py
         - ./mtprotoproxy.py:/home/tgproxy/mtprotoproxy.py
         - /etc/localtime:/etc/localtime:ro
+        - ./sources.list:/etc/apt/sources.list
     logging:
         driver: "json-file"
         options:
